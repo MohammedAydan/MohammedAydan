@@ -87,10 +87,15 @@
 ### 📊 GitHub Activity & Insights
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MohammedAydan&show_icons=true&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohammedAydan&layout=compact&theme=tokyonight&hide_border=true&border_radius=8" alt="Top Languages" width="48%" />
-  <br/><br/>
-  <img src="https://streak-stats.demolab.com?user=MohammedAydan&theme=tokyonight&hide_border=true&border_radius=8" alt="GitHub Streak" width="97%" />
+
+  <p>
+    <img src="https://img.shields.io/github/followers/MohammedAydan?label=Followers&style=for-the-badge&logo=github&color=38BDF8&labelColor=1e293b" alt="Followers" />
+    <img src="https://img.shields.io/github/stars/MohammedAydan?label=Total%20Stars&style=for-the-badge&logo=github&color=38BDF8&labelColor=1e293b" alt="Stars" />
+    <img src="https://img.shields.io/github/repo-size/MohammedAydan/MohammedAydan?label=Profile%20Size&style=for-the-badge&logo=github&color=38BDF8&labelColor=1e293b" alt="Repo Size" />
+  </p>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MohammedAydan&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="98%" />
+
 </div>
 
 ---
