@@ -1,7 +1,9 @@
 <div align="center">
 
+  <h1>Mohammed Aydan</h1>
+
   <a href="https://mohammed-aydan.site/en">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Mohammed+Aydan;Software+Engineer;Full-Stack+%26+Mobile+Developer;Flutter+%7C+.NET+Core+%7C+Laravel+%7C+React" alt="Mohammed Aydan" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Software+Engineer;Full-Stack+%26+Mobile+Developer;Flutter+%7C+.NET+Core+%7C+Laravel+%7C+React" alt="Software Engineer, Full-Stack and Mobile Developer" />
   </a>
 
   <p><strong>Building scalable web architectures, high-performance mobile apps, and robust backend systems.</strong></p>
